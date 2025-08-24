@@ -1,0 +1,34 @@
+
+
+
+
+h1{
+    background-color: blue;
+    color: blanchedalmond;
+    text-align: center;
+}
+.parent{
+    width: 700px;
+    height: 400px;
+    background-color: gray;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+.child{
+    width: 200px;
+    height: 200px;
+    
+}
+.red{
+    background-color: rgba(255, 255, 0, 0.499);
+
+}
+
+.green{
+    background-color: pink;
+}
+
+
